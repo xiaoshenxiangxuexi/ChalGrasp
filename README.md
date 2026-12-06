@@ -26,8 +26,8 @@ Challenging objects account for 46.5% of the single-object samples. The multi-ob
 
 The ChalGrasp dataset and corresponding grasp annotations are available at:
 
-- **Baidu Netdisk:** [Download ChalGrasp](https://pan.baidu.com/s/1BAQ7syO0kUy_GcofIicRfg)
-- **Extraction Code:** `wp6q`
+- **Baidu Netdisk:** [Download ChalGrasp]([https://pan.baidu.com/s/1BAQ7syO0kUy_GcofIicRfg](https://pan.baidu.com/s/1lTaxTIVOLFySwUIElsOW7w?pwd=1111))
+- **Extraction Code:** `1111`
 
 ## Robotic Grasping Demonstrations
 
